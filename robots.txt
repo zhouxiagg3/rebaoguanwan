@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://zhouxiagg3.github.io/rebaoguanwan/sitemap.xml
